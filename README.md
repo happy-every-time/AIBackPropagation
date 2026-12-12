@@ -1,0 +1,2 @@
+# AIBackPropagation
+通过纯CPU进行反向传播来训练AI模型
