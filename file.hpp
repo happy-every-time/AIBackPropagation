@@ -1,5 +1,5 @@
 #pragma once
 #include "node.hpp"
-#include "net.cpp"
+#include "net.hpp"
 #include <fstream>
 #include <string>

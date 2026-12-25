@@ -8,7 +8,6 @@ if (NOT CMAKE_BUILD_TYPE)
 endif ()
 
 add_executable(ABP
-    node.cpp
     net.cpp
     file.cpp
     main.cpp
